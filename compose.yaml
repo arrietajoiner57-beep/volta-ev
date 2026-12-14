@@ -1,0 +1,19 @@
+services:
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: volta
+      MYSQL_USER: volta
+      MYSQL_PASSWORD: volta_dev_only
+      MYSQL_ROOT_PASSWORD: volta_root_dev_only
+    ports:
+      - "127.0.0.1:3307:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "--silent"]
+      interval: 5s
+      timeout: 4s
+      retries: 25
+volumes:
+  mysql-data:

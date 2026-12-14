@@ -1,0 +1,39 @@
+name: Compilación y pruebas
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_DATABASE: volta_test
+          MYSQL_USER: volta
+          MYSQL_PASSWORD: volta_ci_database
+          MYSQL_ROOT_PASSWORD: volta_ci_root
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 --silent"
+          --health-interval=5s --health-timeout=4s --health-retries=30
+    env:
+      DATABASE_URL: mysql://volta:volta_ci_database@127.0.0.1:3306/volta_test
+      JWT_SECRET: volta-ci-desechable-db13783-no-produccion
+      ADMIN_EMAIL: admin@example.com
+      ADMIN_PASSWORD: VoltaCI_Desechable_2026
+      PORT: 3000
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      - run: npm run test:integration
