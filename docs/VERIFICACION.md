@@ -34,3 +34,10 @@ La guía propone cinco temas. El ZIP del instructor identifica este proyecto com
 | Vehículo a cita | Un vehículo puede tener muchas citas; una cita tiene un vehículo. Borrar un vehículo con citas queda bloqueado. |
 | Vehículo a solicitud | Una cotización requiere vehículo; un mensaje de contacto puede guardarse sin él. |
 | Agenda | Una franja activa por fecha y hora para la sede ficticia. La cancelación libera la clave de franja. |
+
+## Variante Vercel
+
+- La compilación produce el sitio estático y una función Node.js bajo `.vercel/output`.
+- La salida se copió a una carpeta aislada y se comprobó con un servidor HTTP local. Pasaron las rutas de React, los activos, el catálogo filtrado, Swagger, el inicio de sesión y el panel con JWT.
+- Las pruebas unitarias y de integración pasaron con MySQL 8.4.13 y una conexión TLS con certificado verificado.
+- Falta verificar el despliegue en una cuenta de Vercel con la base MySQL que se vaya a usar para la entrega.

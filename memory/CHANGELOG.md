@@ -24,3 +24,8 @@ Mantener entradas cronológicas, concisas y verificables. No registrar como impl
 - Se añadió la primera migración de TypeORM, el bloqueo de franjas duplicadas y el uso de datos ficticios en formularios.
 - Se prepararon Docker, Railway, GitHub Actions y la guía de entrega. Los resultados de pruebas se registran en `docs/VERIFICACION.md`.
 - Pasaron las pruebas unitarias y de integración con MySQL 8.4.13 y MariaDB 10.11.18.
+
+## 2026-12-14 · Paquete para Vercel
+
+- Se añadió configuración, adaptador HTTP y compilación para Vercel.
+- Se agregó soporte TLS para MySQL externo y documentación de publicación.

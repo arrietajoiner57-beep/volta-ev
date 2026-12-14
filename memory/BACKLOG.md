@@ -37,7 +37,7 @@
 
 ## Pendientes de esta entrega
 
-- [ ] Subir `volta-ev` al repositorio GitHub del aprendiz y revisar el resultado de Actions.
-- [ ] Crear servicios web y MySQL en Railway, configurar variables y verificar el dominio.
+- [ ] Actualizar el repositorio GitHub del aprendiz con la variante de Vercel y revisar Actions.
+- [ ] Aprovisionar MySQL externo, configurar variables de producción y verificar el dominio de Vercel.
 - [ ] Registrar iteraciones y consumo observados en la herramienta de IA elegida.
 - [ ] Para una operación comercial futura, definir pasarela de pagos, privacidad, disponibilidad de inventario, backups, integración de correo y registro de clientes.

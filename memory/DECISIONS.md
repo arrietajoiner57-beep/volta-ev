@@ -62,3 +62,10 @@
 - **Contexto:** El aprendiz necesita subir el repositorio a GitHub y publicar un dominio accesible.
 - **Decisión:** Se documenta GitHub para código y CI y Railway para la aplicación y MySQL.
 - **Consecuencias:** La publicación y sus costos dependen de la cuenta del aprendiz. Docker Compose cubre el arranque local.
+
+## D-009 — Entrega alternativa en Vercel
+
+- **Estado:** CONFIRMADA por la configuración del ZIP
+- **Fecha:** 2026-12-14
+- **Decisión:** Servir React como archivos estáticos y NestJS en una función Node.js sobre el mismo dominio. Mantener MySQL externo con verificación TLS.
+- **Consecuencia:** El proyecto requiere la URI y credenciales de MySQL en las variables de Vercel. El arranque convencional sigue disponible para ejecución local y Docker.

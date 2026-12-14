@@ -37,6 +37,7 @@ Para editar con recarga automática, ejecuta `npm run dev:api` y `npm run dev:we
 
 ## Entrega
 
+- [Actualizar GitHub y desplegar en Vercel](docs/ENTREGA_VERCEL.md)
 - [Subir a GitHub y desplegar en Railway](docs/ENTREGA_GITHUB_RAILWAY.md)
 - [Requisitos del PDF y recorrido de evaluación](docs/VERIFICACION.md)
 - [Prompt maestro y micro-prompts](docs/PROMPT_MAESTRO.md)

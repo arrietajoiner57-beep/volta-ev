@@ -13,3 +13,7 @@ Volta EV es un concesionario ficticio para el Laboratorio 2 de Diseño Web del S
 - Despliegue en Railway y publicación en GitHub pendientes desde la cuenta del aprendiz.
 
 Consulta `docs/VERIFICACION.md` para los resultados y evidencias. Mantén esta memoria sincronizada con hechos comprobados.
+
+## Variante Vercel
+
+La copia de entrega para Vercel usa la misma aplicación NestJS en una función HTTP. La compilación prepara la SPA y el adaptador en `.vercel/output`. Una base MySQL externa con TLS aporta la persistencia. El repositorio original ya está en GitHub y la variante debe subirse a ese repositorio si se elige Vercel.
